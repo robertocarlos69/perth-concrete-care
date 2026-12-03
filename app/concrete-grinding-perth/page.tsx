@@ -319,6 +319,16 @@ export default function Page() {
             <p className="mt-3 text-xs text-stone-500">
               Fixed-price written quote · No obligation
             </p>
+
+            <div className="mt-5 border-t border-stone-200 pt-4">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
+                Guides &amp; advice
+              </div>
+              <div className="mt-3 grid gap-3 text-sm">
+                <Link href="/blog/concrete-surface-profile-csp-explained-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Why coatings peel: CSP explained →</Link>
+                <Link href="/blog/concrete-stains-honing-not-chemicals-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Stains that need grinding out →</Link>
+              </div>
+            </div>
           </div>
 
           <div className="rounded-3xl border border-stone-200 bg-white p-7 md:p-8 shadow-sm">
@@ -330,17 +340,6 @@ export default function Page() {
               <Link href="/concrete-repair-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete repair →</Link>
               <Link href="/contact" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Contact →</Link>
             </div>
-
-            <div className="mt-5 border-t border-stone-200 pt-4">
-              <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Guides &amp; advice
-              </div>
-              <div className="mt-3 grid gap-3 text-sm">
-                <Link href="/blog/concrete-surface-profile-csp-explained-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Why coatings peel: CSP explained →</Link>
-                <Link href="/blog/concrete-stains-honing-not-chemicals-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Stains that need grinding out →</Link>
-              </div>
-            </div>
-
           </div>
         </div>
       </section>

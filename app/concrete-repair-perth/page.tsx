@@ -262,16 +262,6 @@ export default function Page() {
               <p className="mt-3 text-xs text-stone-500">
                 Fixed-price written quote · No obligation
               </p>
-            </div>
-
-            <div className="rounded-3xl border border-stone-200 bg-stone-50 p-7 md:p-8 shadow-sm">
-              <h2 className="text-xl font-bold text-stone-900">Related services</h2>
-              <div className="mt-4 grid gap-3 text-sm">
-                <Link href="/concrete-grinding-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete grinding &amp; prep →</Link>
-                <Link href="/concrete-polishing-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete polishing →</Link>
-                <Link href="/epoxy-flake-flooring-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Epoxy flake floors →</Link>
-                <Link href="/contact" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Contact →</Link>
-              </div>
 
               <div className="mt-5 border-t border-stone-200 pt-4">
                 <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
@@ -281,6 +271,16 @@ export default function Page() {
                   <Link href="/blog/concrete-slab-moisture-testing-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Slab moisture testing explained →</Link>
                   <Link href="/blog/concrete-surface-profile-csp-explained-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Why coatings peel: CSP explained →</Link>
                 </div>
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-stone-200 bg-stone-50 p-7 md:p-8 shadow-sm">
+              <h2 className="text-xl font-bold text-stone-900">Related services</h2>
+              <div className="mt-4 grid gap-3 text-sm">
+                <Link href="/concrete-grinding-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete grinding &amp; prep →</Link>
+                <Link href="/concrete-polishing-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete polishing →</Link>
+                <Link href="/epoxy-flake-flooring-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Epoxy flake floors →</Link>
+                <Link href="/contact" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Contact →</Link>
               </div>
             </div>
           </div>
