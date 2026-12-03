@@ -233,7 +233,7 @@ export default function Page() {
       {/* SERVICE AREA + RELATED — white band */}
       <section className="bg-white">
         <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div className="grid gap-6 lg:grid-cols-3 lg:items-start">
             <div className="rounded-3xl border border-stone-200 bg-stone-50 p-7 md:p-8 shadow-sm">
               <h2 className="text-xl font-bold text-stone-900">Service area</h2>
               <p className="mt-4 text-sm text-stone-700 leading-relaxed">

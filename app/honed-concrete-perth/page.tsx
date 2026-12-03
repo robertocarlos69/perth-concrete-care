@@ -476,7 +476,7 @@ export default function Page() {
 
       {/* PRICE + SERVICE AREA + RELATED — stone band */}
       <section className="mx-auto max-w-6xl px-4 py-16 md:py-20">
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-6 lg:grid-cols-3 lg:items-start">
           <div className="rounded-3xl border border-stone-200 bg-white p-7 md:p-8 shadow-sm">
             <h2 className="text-xl font-bold text-stone-900">Price guide</h2>
             <div className="mt-4 flex items-baseline gap-1">
@@ -513,6 +513,17 @@ export default function Page() {
               <li>Driveways &amp; paths</li>
               <li>Rough exposed aggregate rescue</li>
             </ul>
+
+            <div className="mt-6 border-t border-stone-200 pt-4">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
+                Areas we serve
+              </div>
+              <div className="mt-3 grid gap-3 text-sm">
+                <Link href="/concrete-flooring/scarborough" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete flooring Scarborough →</Link>
+                <Link href="/concrete-flooring/mindarie" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete flooring Mindarie →</Link>
+                <Link href="/concrete-flooring/duncraig" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete flooring Duncraig →</Link>
+              </div>
+            </div>
           </div>
 
           <div className="rounded-3xl border border-stone-200 bg-white p-7 md:p-8 shadow-sm">
@@ -543,16 +554,6 @@ export default function Page() {
               </div>
             </div>
 
-            <div className="mt-5 border-t border-stone-200 pt-4">
-              <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
-                Areas we serve
-              </div>
-              <div className="mt-3 grid gap-3 text-sm">
-                <Link href="/concrete-flooring/scarborough" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete flooring Scarborough →</Link>
-                <Link href="/concrete-flooring/mindarie" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete flooring Mindarie →</Link>
-                <Link href="/concrete-flooring/duncraig" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Concrete flooring Duncraig →</Link>
-              </div>
-            </div>
           </div>
         </div>
       </section>
