@@ -224,8 +224,12 @@ export default function Page() {
             Bore stains that won&rsquo;t budge?
           </p>
           <p className="mt-2 text-stone-700 leading-relaxed">
-            Send us a photo and we&rsquo;ll tell you whether they&rsquo;ll
-            treat out or need honing. Call{" "}
+            We offer{" "}
+            <Link href="/bore-water-stain-removal-perth" className={aCls}>
+              bore water stain removal
+            </Link>{" "}
+            as a service across Perth. Send us a photo and we&rsquo;ll tell
+            you whether they&rsquo;ll treat out or need honing. Call{" "}
             <a href={`tel:${business.phoneHref}`} className={aCls}>{business.phoneDisplay}</a>{" "}
             or email{" "}
             <a href={`mailto:${business.email}`} className={aCls}>{business.email}</a>.
