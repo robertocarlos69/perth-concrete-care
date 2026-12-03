@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { business, trustSignals } from "./lib/site";
+import { blogPosts } from "./lib/blog";
 import { getSuburb } from "./lib/suburbs";
 import GoogleReviewsCarousel from "./components/GoogleReviewsCarousel";
 
@@ -811,6 +812,56 @@ multiple
 
                 <GoogleReviewsCarousel />
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Latest guides */}
+        <section className="relative bg-white">
+          <div className="max-w-7xl mx-auto px-4 py-14">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <h2 className="text-2xl md:text-3xl font-extrabold text-stone-900">
+                  Guides &amp; advice
+                </h2>
+                <p className="mt-2 text-sm text-stone-600">
+                  Real answers from our own jobs: honing, sealing, stains and
+                  slab prep.
+                </p>
+              </div>
+              <Link href="/blog" className="text-sm font-semibold text-emerald-700 hover:underline">
+                View all guides →
+              </Link>
+            </div>
+            <div className="mt-8 grid gap-6 md:grid-cols-3">
+              {blogPosts.slice(0, 3).map((post) => (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="group rounded-2xl border border-stone-200 bg-white overflow-hidden shadow-sm hover:shadow-md hover:border-emerald-300 transition-all"
+                >
+                  <div className="relative aspect-[16/9] w-full overflow-hidden bg-stone-100">
+                    <Image
+                      src={post.image}
+                      alt={post.imageAlt}
+                      fill
+                      className="object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                      sizes="(min-width: 768px) 384px, 100vw"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <span className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
+                      {post.category}
+                    </span>
+                    <h3 className="mt-2 font-bold text-stone-900 leading-snug">
+                      {post.title}
+                    </h3>
+                    <p className="mt-2 text-sm text-stone-600 line-clamp-2">
+                      {post.excerpt}
+                    </p>
+                  </div>
+                </Link>
+              ))}
             </div>
           </div>
         </section>

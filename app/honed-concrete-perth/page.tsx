@@ -534,6 +534,17 @@ export default function Page() {
 
             <div className="mt-5 border-t border-stone-200 pt-4">
               <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
+                Guides &amp; advice
+              </div>
+              <div className="mt-3 grid gap-3 text-sm">
+                <Link href="/blog/cleaning-resealing-honed-exposed-aggregate-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Cleaning &amp; resealing honed concrete →</Link>
+                <Link href="/blog/honing-exposed-aggregate-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Fixing rough exposed aggregate →</Link>
+                <Link href="/blog/concrete-stains-honing-not-chemicals-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Stains that need honing out →</Link>
+              </div>
+            </div>
+
+            <div className="mt-5 border-t border-stone-200 pt-4">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
                 Areas we serve
               </div>
               <div className="mt-3 grid gap-3 text-sm">

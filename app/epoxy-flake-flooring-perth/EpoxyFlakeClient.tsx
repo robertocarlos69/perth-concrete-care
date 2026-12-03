@@ -387,6 +387,20 @@ export default function EpoxyFlakeClient({ faqs }: { faqs: Faq[] }) {
         </ul>
       </section>
 
+      <section className="mt-16">
+        <h2 className="text-2xl md:text-3xl font-extrabold text-stone-900">
+          Guides &amp; advice
+        </h2>
+        <p className="mt-2 text-sm text-stone-600">
+          How we prepare slabs and why coatings last, straight from our own
+          jobs.
+        </p>
+        <div className="mt-6 grid gap-3 text-sm sm:grid-cols-2">
+          <Link href="/blog/how-to-prep-garage-floor-before-epoxy-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">How to prep a garage floor before epoxy →</Link>
+          <Link href="/blog/concrete-surface-profile-csp-explained-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Why coatings peel: CSP explained →</Link>
+        </div>
+      </section>
+
       {/* BOTTOM CTA */}
       <section className="mt-16 rounded-3xl bg-stone-950 p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
         <div>

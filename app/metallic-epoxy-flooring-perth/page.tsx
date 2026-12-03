@@ -313,6 +313,16 @@ export default function Page() {
 
             <div className="mt-5 border-t border-stone-200 pt-4">
               <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
+                Guides &amp; advice
+              </div>
+              <div className="mt-3 grid gap-3 text-sm">
+                <Link href="/blog/how-to-prep-garage-floor-before-epoxy-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">How we prep before epoxy &rarr;</Link>
+                <Link href="/blog/concrete-surface-profile-csp-explained-perth" className="rounded-xl border border-stone-200 bg-white px-4 py-3 hover:bg-stone-50 hover:border-emerald-300 hover:translate-x-1 transition-all duration-200">Why coatings peel: CSP explained &rarr;</Link>
+              </div>
+            </div>
+
+            <div className="mt-5 border-t border-stone-200 pt-4">
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-emerald-700">
                 Areas we serve
               </div>
               <div className="mt-3 grid gap-3 text-sm">

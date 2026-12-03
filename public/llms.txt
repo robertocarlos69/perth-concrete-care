@@ -20,6 +20,19 @@ Key facts:
 - [Concrete grinding Perth](https://perthconcretecare.com.au/concrete-grinding-perth): Grinding, coating/glue removal, slab levelling and surface preparation.
 - [Epoxy floor visualiser](https://perthconcretecare.com.au/epoxy-floor-visualiser-perth): Preview epoxy flake colours on your floor.
 
+## Guides
+
+- [Cleaning and resealing honed and exposed aggregate concrete](https://perthconcretecare.com.au/blog/cleaning-resealing-honed-exposed-aggregate-perth): How to pressure wash and reseal each finish, sealer selection, maintenance intervals.
+- [How to remove bore water stains from concrete](https://perthconcretecare.com.au/blog/remove-bore-water-stains-concrete-perth): Causes of orange iron staining in Perth, chemical treatment, when honing is needed.
+- [Why has my exposed aggregate sealer turned white?](https://perthconcretecare.com.au/blog/exposed-aggregate-sealer-turned-white-perth): Moisture blush, incompatible products, efflorescence; revive vs strip.
+- [Concrete stains that need honing out, not chemicals](https://perthconcretecare.com.au/blog/concrete-stains-honing-not-chemicals-perth): Which stains respond to cleaners and which need mechanical honing.
+- [Warehouse floor dusting: how to stop it](https://perthconcretecare.com.au/blog/warehouse-floor-dust-control-perth): Auto scrubbing, densification and penetrating sealers for industrial slabs.
+- [Exposed aggregate too rough? Honing fixes it](https://perthconcretecare.com.au/blog/honing-exposed-aggregate-perth): Honing existing washed aggregate, costs ($90-$100/m²), colour change, suitability.
+- [How to prep a garage floor before epoxy](https://perthconcretecare.com.au/blog/how-to-prep-garage-floor-before-epoxy-perth): Cleaning, moisture testing, diamond grinding, crack repair, priming.
+- [Concrete surface profile (CSP) explained](https://perthconcretecare.com.au/blog/concrete-surface-profile-csp-explained-perth): The ICRI CSP 1-9 scale and why the wrong profile makes coatings peel.
+- [Concrete slab moisture testing in Perth](https://perthconcretecare.com.au/blog/concrete-slab-moisture-testing-perth): Testing to AS 1884 / ASTM F2170, expected RH and pH values, $250 per slab.
+- [Honed vs polished concrete vs exposed aggregate](https://perthconcretecare.com.au/blog/honed-vs-polished-vs-exposed-aggregate-perth): How each finish is made, slip and cost differences, which suits where.
+
 ## Pricing
 
 - [Structured pricing data](https://perthconcretecare.com.au/pricing.md): Machine-readable price guide per service.
